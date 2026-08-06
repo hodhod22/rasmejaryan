@@ -22,4 +22,8 @@ kabootar run ../rasmejaryan/examples/minimal.kab
 Rasmejaryan är **proprietär** – se [LICENSE](LICENSE).
 
 **Betallicens införs när Phase 1 är klar.** Tills dess: utvärdering/utveckling utan betalning.
-Planerade priser därefter: Individual **$10**/år, Company **$100**/år.
+
+| Användare | Pris / år |
+|-----------|-----------|
+| Privatperson (Individual) | **$10** |
+| Företag (Company) | **$100** |

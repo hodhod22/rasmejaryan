@@ -1,18 +1,14 @@
 @version "1.0.0"
 
-// import "rasmejaryan/core/aero"
+// rasmejaryan lift helpers over motor cad/aero
+import "cad/aero"
 
 pub fn estimateCl(surface, alphaDeg) {
-    if alphaDeg == null || alphaDeg == undefined { alphaDeg = 0.0 }
-    return surface["cl0"] + surface["cla"] * alphaDeg
+    return aeroEstimateCl(surface, alphaDeg)
 }
 
 pub fn estimateLift(model, surfaceIndex) {
-    let s = model["surfaces"][surfaceIndex]
-    let flow = model["flow"]
-    let cl = estimateCl(s, flow["alphaDeg"])
-    let q = 0.5 * flow["rho"] * flow["v"] * flow["v"]
-    return q * s["area"] * cl
+    return aeroEstimateLift(model, surfaceIndex)
 }
 
 pub fn surfaceCount(model) {
