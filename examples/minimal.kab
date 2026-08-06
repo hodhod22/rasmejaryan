@@ -1,0 +1,12 @@
+@version "1.0.0"
+
+import "rasmejaryan/core/model"
+import "rasmejaryan/core/aero"
+
+let m = createAeroModel("wing")
+m = addAirfoil(m, "main", 1.2, 10.0)
+m = setFlow(m, 40.0, 5.0, 1.225)
+let L = estimateLift(m, 0)
+println(surfaceCount(m) == 1)
+println(L > 0.0)
+println(m["flow"]["alphaDeg"] == 5.0)

@@ -1,0 +1,4 @@
+@version "1.0.0"
+
+// Prefer leaf imports (docs/IMPORTS.md).
+pub import "rasmejaryan/core"
